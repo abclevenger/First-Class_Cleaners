@@ -35,7 +35,7 @@ export function ScrollCta() {
             clipRule="evenodd"
           />
         </svg>
-        Get your quote
+        Check my price
       </a>
     </div>
   );

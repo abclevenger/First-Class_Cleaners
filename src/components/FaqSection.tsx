@@ -18,8 +18,7 @@ export function FaqSection() {
             Frequently asked questions
           </h2>
           <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
-            Straight answers about areas we serve, booking, estimates, rentals, and
-            how we work.
+            Straight answers about how we work, what we charge, and what to expect.
           </p>
         </div>
         <div className="mt-10 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-slate-50/50">
@@ -62,7 +61,7 @@ export function FaqSection() {
           </Link>{" "}
           or{" "}
           <Link href="/#quote" className="font-semibold text-navy hover:underline">
-            get an instant quote
+            check your price
           </Link>
           .
         </p>

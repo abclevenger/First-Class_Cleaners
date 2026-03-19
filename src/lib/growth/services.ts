@@ -21,69 +21,69 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     slug: "vacation-rental-cleaning",
     title: "Vacation Rental & STR Cleaning | Franklin, Highlands, Cashiers",
     description:
-      "Professional short-term rental turnover cleaning in Western NC. Guest-ready standards, fast turnaround, optional laundry & restocking.",
-    h1: "Vacation Rental & Short-Term Rental Cleaning",
+      "Turnover cleaning built for real check-out pressure. Guest-ready every time across Franklin, Highlands & Cashiers NC. See your price in 2 minutes.",
+    h1: "Vacation Rental & STR Cleaning",
     intro:
-      "Your occupancy and reviews depend on spotless turnovers. We specialize in vacation rental and STR cleaning across Franklin, Highlands, and Cashiers—so every check-in feels five-star, from floors and bathrooms to kitchens and finishing touches you define.",
+      "Your reviews live and die by turnover quality. We built our entire workflow around the reality hosts actually face \u2014 tight windows, late checkouts, and guests who notice everything. Every turnover in Franklin, Highlands, and Cashiers gets the same checklist-driven standard.",
     bullets: [
-      "Turnover-focused workflows: speed without cutting corners",
-      "Custom checklists for your property type (cabins, condos, large homes)",
-      "Add-ons for laundry, restocking, grills, hot tubs, and more—scoped in your quote",
-      "Written estimates and consistent pricing you can plan around",
+      "Turnover workflow built around real check-out/check-in times, not guesswork",
+      "Custom checklists for cabins, condos, lake houses \u2014 your property, your priorities",
+      "Add-ons for laundry, restocking, grills, hot tubs \u2014 scoped and priced before we start",
+      "Same-day turnovers when the window and our route allow \u2014 we\u2019ll be honest about feasibility",
     ],
     relatedLocations:
-      "We actively clean in Franklin, Highlands, and Cashiers. Choose your area on the quote form.",
+      "We clean in Franklin, Highlands, and Cashiers daily. Drop your address in the quote form and we\u2019ll confirm coverage.",
   },
   "airbnb-cleaning": {
     slug: "airbnb-cleaning",
-    title: "Airbnb Cleaning Service in Western North Carolina",
+    title: "Airbnb Cleaning Service | Western North Carolina",
     description:
-      "Airbnb turnover cleaning for NC mountain rentals. Reliable scheduling, photo-ready results, and clear communication with hosts.",
+      "The Airbnb turnover cleaner hosts stop worrying about. Reliable timing, photo-ready results, and zero missed details across WNC mountain rentals.",
     h1: "Airbnb Turnover Cleaning",
     intro:
-      "Airbnb guests notice the details. We clean for hosts who need dependable timing, strong communication, and repeatable quality—whether you manage one listing or a small portfolio in the Franklin–Highlands–Cashiers corridor.",
+      "Airbnb guests notice what your last cleaner missed. We clean for hosts who need one thing above all else: reliability. Dependable timing, repeatable quality, and clear communication \u2014 whether you manage one listing or a small portfolio across the Franklin\u2013Highlands\u2013Cashiers corridor.",
     bullets: [
-      "Designed around check-out and check-in windows",
-      "Help protect your rating with consistent kitchen and bath presentation",
-      "Easy quote flow: bedrooms, baths, sq ft, add-ons, and service area",
-      "Optional deep-clean blocks for longer gaps between guests",
+      "Designed around your actual departure and arrival times \u2014 not a vague afternoon window",
+      "Consistent kitchen and bathroom presentation that protects your rating",
+      "Simple quote flow: bedrooms, baths, square footage, add-ons, service area \u2014 done",
+      "Optional deep-clean blocks between guests when you have a longer gap",
     ],
     relatedLocations:
-      "Serving mountain markets near Franklin, Highlands, and Cashiers—tell us your address when you book.",
+      "Serving mountain Airbnb markets near Franklin, Highlands, and Cashiers. Tell us your address when you book.",
   },
   "deep-cleaning": {
     slug: "deep-cleaning",
     title: "Deep Cleaning Services | Mountain Homes & Rentals",
     description:
-      "Seasonal and top-to-bottom deep cleaning for NC mountain homes. Baseboards, fixtures, kitchens, baths, and owner priorities.",
+      "The reset your property actually needs. Top-to-bottom deep cleaning for WNC mountain homes \u2014 baseboards, fixtures, buildup, and everything regular cleaning skips.",
     h1: "Deep Cleaning for Homes & Rentals",
     intro:
-      "Deep cleaning is the reset button: ideal before listing season, after a busy rental stretch, or when a standard clean isn’t enough. We prioritize high-impact areas and agree on scope up front so you know what’s included.",
+      "Deep cleaning is the reset button. Before listing season, after a brutal rental stretch, or when a regular clean just isn\u2019t cutting it anymore. We agree on scope up front so you know exactly what\u2019s included \u2014 no guessing, no surprises.",
     bullets: [
-      "Great for spring refresh, owner stays, or pre-sale presentation",
-      "Kitchens and bathrooms get extra attention on request",
-      "Pair with our standard recurring service after a deep clean",
-      "Estimates reflect home size, baths, and selected add-ons",
+      "Ideal for spring refresh, owner stays, pre-sale prep, or post-season recovery",
+      "Kitchens and bathrooms get the extra attention they need \u2014 buildup, edges, corners",
+      "Pair with recurring service after the deep clean to keep the momentum",
+      "Priced by home size, bathrooms, and selected add-ons \u2014 confirmed in writing",
     ],
     relatedLocations:
-      "Available in Franklin, Highlands, Cashiers, and nearby—request a quote with your service area.",
+      "Available in Franklin, Highlands, Cashiers, and nearby communities. Request a quote with your service area.",
   },
   "move-out-cleaning": {
     slug: "move-out-cleaning",
     title: "Move-Out Cleaning | Franklin, Highlands, Cashiers NC",
     description:
-      "Move-out and rental transition cleaning in Western NC. Help protect deposits and hand off a clean space to the next guest or owner.",
+      "Leave it spotless and move on. Move-out and transition cleaning for tenants, homeowners, and hosts switching between rental models in Western NC.",
     h1: "Move-Out & Transition Cleaning",
     intro:
-      "Moving is stressful enough. We clean for vacant handoffs so you can focus on logistics—whether you’re a tenant, homeowner, or host between long-term and short-term use.",
+      "Moving is stressful enough without scrubbing baseboards at midnight. We clean for vacant handoffs so you can focus on the logistics \u2014 whether you\u2019re a tenant protecting a deposit, a homeowner selling, or a host switching between long-term and short-term use.",
     bullets: [
-      "Kitchens, baths, floors, dusting, and agreed touch points",
-      "Scope aligned with landlord or PM requirements when you share them",
-      "Combine with deep-clean add-ons for tougher jobs",
-      "Book ahead when possible for best availability",
+      "Kitchens, bathrooms, floors, dusting, and every agreed-upon touch point",
+      "Scope aligned with landlord or property manager requirements when you share them",
+      "Combine with deep-clean add-ons for tougher jobs \u2014 priced before we start",
+      "Book ahead when possible for best crew availability",
     ],
     relatedLocations:
-      "Based in the Franklin / Highlands / Cashiers market—include your town in the quote form.",
+      "Based in the Franklin / Highlands / Cashiers market. Include your town in the quote form.",
   },
 };
 

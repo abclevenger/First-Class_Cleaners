@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = buildPageMetadata({
   title:
     "Commercial & Office Cleaning in Franklin, Highlands & Cashiers NC",
-  description: `Reliable commercial cleaning for offices, retail, and professional spaces in Franklin, Highlands & Cashiers NC. Consistent, checklist-based service from ${BUSINESS_NAME}. Get a custom quote.`,
+  description: `The office cleaning Franklin, Highlands & Cashiers NC businesses trust. Same checklist-driven reliability Airbnb hosts depend on \u2014 applied to your workspace. Get a custom quote.`,
   path: "/commercial-cleaning",
   keywords: [
     "office cleaning Franklin NC",
@@ -33,7 +33,7 @@ const serviceBreakdown = [
   {
     title: "Office cleaning",
     description:
-      "Desks, common areas, restrooms, kitchens, and floors — kept consistently clean so your team can focus on work, not messes.",
+      "Desks, common areas, restrooms, kitchens, and floors \u2014 consistently clean so your team focuses on work, not the state of the bathroom.",
     icon: (
       <svg className="h-6 w-6 text-gold" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" aria-hidden="true">
         <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3H21m-3.75 3H21" />
@@ -43,7 +43,7 @@ const serviceBreakdown = [
   {
     title: "Small business cleaning",
     description:
-      "Retail shops, studios, and professional suites — we work around your hours and your customers so there's zero disruption.",
+      "Retail shops, studios, and professional suites \u2014 we work around your hours and your customers. Zero disruption, every visit.",
     icon: (
       <svg className="h-6 w-6 text-gold" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" aria-hidden="true">
         <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.016A3.001 3.001 0 0021 9.349m-18 0h18" />
@@ -53,7 +53,7 @@ const serviceBreakdown = [
   {
     title: "Recurring cleaning plans",
     description:
-      "Weekly, biweekly, or custom schedules — consistent quality on a timeline you define, with the same trusted team every visit.",
+      "Weekly, biweekly, or custom \u2014 same team, same day, same standard. You stop thinking about cleaning entirely.",
     icon: (
       <svg className="h-6 w-6 text-gold" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" aria-hidden="true">
         <path strokeLinecap="round" strokeLinejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
@@ -65,19 +65,19 @@ const serviceBreakdown = [
 const benefits = [
   {
     title: "Reliable scheduling",
-    detail: "We show up on time, every time — no chasing, no excuses. Same team, same day, same standard.",
+    detail: "We show up on time, every time. No chasing, no excuses. You stop wondering if we\u2019re coming.",
   },
   {
     title: "Consistent quality",
-    detail: "Checklist-based cleaning means nothing gets skipped. Every surface, every restroom, every visit.",
+    detail: "Checklist-based cleaning means nothing gets skipped. Your restrooms, your breakroom, your lobby \u2014 every visit.",
   },
   {
     title: "Trusted local team",
-    detail: "Insured and locally operated in Western NC. We know this market and we're accountable to it.",
+    detail: "Insured, locally owned, and accountable. We\u2019re not a franchise sending strangers \u2014 you know who\u2019s cleaning your space.",
   },
   {
     title: "Flexible timing",
-    detail: "After-hours, early mornings, or between shifts — we clean when it works for your business, not ours.",
+    detail: "After-hours, early mornings, or between shifts \u2014 we clean when it works for your business, not ours.",
   },
 ] as const;
 
@@ -114,21 +114,20 @@ export default function CommercialCleaningPage() {
               ]}
             />
             <h1 className="mt-4 font-display text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl">
-              A workspace your team
-              <span className="text-gold"> actually notices</span>
+              Your workspace, handled.
+              <span className="text-gold"> Every single week.</span>
             </h1>
             <p className="mt-5 max-w-lg text-base leading-relaxed text-slate-300 sm:text-lg">
-              Reliable, detail-focused commercial cleaning for offices and small
-              businesses across Franklin, Highlands, and Cashiers, NC. Same
-              checklist-driven approach our Airbnb hosts trust — applied to your
-              professional space.
+              Stop chasing your cleaning crew. We bring the same
+              checklist-driven reliability that Airbnb hosts depend on to offices
+              and professional spaces across Franklin, Highlands, and Cashiers, NC.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link
                 href="/#quote"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-gold px-7 py-3.5 text-sm font-bold text-navy-950 shadow-lg shadow-gold/20 transition hover:bg-gold-light hover:shadow-xl"
               >
-                Get a custom quote
+                Get my custom quote
               </Link>
               <a
                 href={`tel:${SITE_PHONE_E164}`}
@@ -151,7 +150,7 @@ export default function CommercialCleaningPage() {
               priority
             />
             <div className="absolute -bottom-4 -left-4 rounded-xl bg-gold/95 px-4 py-2.5 text-xs font-bold text-navy-950 shadow-lg backdrop-blur">
-              Same reliability. Professional spaces.
+              Same team. Same day. Every week.
             </div>
           </div>
         </div>
@@ -165,8 +164,8 @@ export default function CommercialCleaningPage() {
               What we clean
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
-              From daily office upkeep to deep periodic resets, we tailor every
-              plan to your space, your schedule, and your standards.
+              Daily upkeep or periodic deep resets \u2014 we tailor every plan to
+              your space, your schedule, and the standard your business requires.
             </p>
           </div>
         </RevealOnScroll>
@@ -222,8 +221,8 @@ export default function CommercialCleaningPage() {
             Spaces we keep spotless
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-center text-base leading-relaxed text-slate-600">
-            If your business has a door, we can keep it clean. Here are some of
-            the spaces we serve across Western North Carolina.
+            If your business has a door, we can keep it clean. Here are
+            some of the spaces we handle across Western NC.
           </p>
         </RevealOnScroll>
         <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:gap-6">
@@ -249,17 +248,16 @@ export default function CommercialCleaningPage() {
             </h2>
             <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-slate-300">
               The same checklist-driven approach that keeps Airbnb hosts rated
-              five stars is now available for your office or business. We don't
-              cut corners, we don't skip visits, and we don't send a different
-              crew every week. {BUSINESS_NAME} delivers the kind of consistency
-              your workspace deserves.
+              five stars \u2014 now in your office. We don&apos;t cut corners. We
+              don&apos;t skip visits. And we don&apos;t send a different crew
+              every week. Your workspace gets the consistency it deserves.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <Link
                 href="/#quote"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-gold px-7 py-3.5 text-sm font-bold text-navy-950 shadow-lg shadow-gold/20 transition hover:bg-gold-light hover:shadow-xl"
               >
-                Get your custom quote
+                Get my custom quote
               </Link>
               <a
                 href={`tel:${SITE_PHONE_E164}`}

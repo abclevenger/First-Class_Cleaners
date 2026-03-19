@@ -6,73 +6,72 @@ export type FaqItem = {
   answer: string;
 };
 
-/** Homepage + general business FAQs — visible accordions; FAQPage JSON-LD is merged in `homepageJsonLdGraph()`. */
 export const HOMEPAGE_FAQS: FaqItem[] = [
   {
     id: "service-areas",
-    question: "What areas do you serve for house cleaning and Airbnb turnovers?",
+    question: "Where do you clean?",
     answer:
-      "We focus on Franklin, Highlands, and Cashiers, North Carolina, plus nearby mountain communities along typical drive routes. Drop your address into the quote form—we’ll confirm coverage, drive time, and pricing before we lock a date.",
+      "We cover Franklin, Highlands, and Cashiers, NC, plus nearby mountain communities along our daily routes. Drop your address in the quote form \u2014 we\u2019ll confirm coverage, drive time, and pricing before anything is booked.",
   },
   {
     id: "same-day-turnover",
-    question: "Do you offer same-day turnover cleaning for short-term rentals?",
+    question: "Can you do same-day turnovers between guests?",
     answer:
-      "Often yes—when your check-out and check-in window allows enough time and we have crew availability that day. Same-day turnover cleaning is common in busy markets like Highlands and Cashiers, but we never promise a slot without confirming drive time, property size, and your exact times. Tell us your gap when you request an instant quote.",
+      "Often yes \u2014 when your check-out/check-in window gives us enough time and we have crew availability. Same-day turnovers are common in Highlands and Cashiers especially. We\u2019ll never promise a slot without confirming property size, drive time, and your exact window. Just tell us your gap when you request a quote.",
   },
   {
     id: "str-airbnb",
-    question: "Do you clean Airbnb and Vrbo properties in Highlands or Cashiers?",
+    question: "Do you handle Airbnb and Vrbo turnovers?",
     answer:
-      "Yes. We specialize in host-ready turnovers: kitchens, baths, floors, linen resets, trash removal, and checklist items you specify. Share your platform (Airbnb, Vrbo, direct) and your checkout/check-in times so we can align the clean with real guest movement—not guesswork.",
+      "That\u2019s our specialty. Kitchens, baths, floors, linen resets, trash, and whatever checklist items you need. Share your platform and checkout/check-in times so we can align the clean with real guest movement \u2014 not guesswork.",
   },
   {
     id: "supplies",
-    question: "Do you bring your own supplies and equipment?",
+    question: "Do you bring your own supplies?",
     answer:
-      "Yes. Our teams arrive with professional-grade products and tools. If you prefer specific products in your home or rental, tell us when you book and we will note it on your work order.",
+      "Yes. Our teams arrive with professional-grade products and equipment. If you have specific product preferences for your home or rental, tell us when you book and we\u2019ll note it on your work order.",
   },
   {
     id: "quote-vs-final",
     question: "Is the online estimate my final price?",
     answer:
-      "No—the instant quote is a starting point from the details you enter (beds, baths, sq ft, add-ons). You’ll get written scope and approval before any paid work. Final price reflects real-world condition, access, pets, and specials agreed in advance.",
+      "It\u2019s a starting point based on what you enter (beds, baths, square footage, add-ons). You\u2019ll get written scope and approval before any paid work. The final price reflects real-world condition, access, and anything agreed in advance. No surprises.",
   },
   {
     id: "booking",
-    question: "How do I schedule house cleaning or a rental turnover?",
+    question: "How do I book a cleaning?",
     answer:
-      `Start with our online quote for the fastest ballpark, or call/text ${SITE_PHONE_DISPLAY} and email ${SITE_EMAIL}. We confirm scope, timing (including same-day turnover cleaning when possible), and pricing before your appointment is official.`,
+      `Fastest way: use the online quote form for an instant ballpark. Or call/text ${SITE_PHONE_DISPLAY} or email ${SITE_EMAIL}. We confirm scope, timing, and pricing before your appointment is official.`,
   },
   {
     id: "deep-vs-standard",
-    question: "What is the difference between a standard clean and a deep clean?",
+    question: "What\u2019s the difference between standard and deep cleaning?",
     answer:
-      "A standard clean maintains a home or rental on a recurring or turnover basis—kitchens, baths, floors, surfaces, and agreed priorities. A deep clean is a heavier reset: more detail on edges, buildup, and areas that are not part of every visit. We scope deep work in writing so expectations are clear.",
+      "Standard cleaning maintains your home or rental on a recurring basis \u2014 kitchens, baths, floors, surfaces, and agreed priorities. Deep cleaning is a heavier reset: buildup, edges, and areas that don\u2019t get attention on every visit. We scope deep work in writing so expectations are clear on both sides.",
   },
   {
     id: "pets",
     question: "What if I have pets?",
     answer:
-      "Let us know about pets when you book. We plan around allergies, secured animals, and homeowner preferences (crating, rooms to skip, etc.) so visits stay safe and stress-free for everyone.",
+      "Just let us know. We plan around allergies, secured animals, and your preferences (crating, rooms to skip, etc.) so visits stay safe and stress-free for everyone \u2014 including the pets.",
   },
   {
     id: "insurance",
     question: "Are you insured?",
     answer:
-      "We operate as a professional cleaning service and carry coverage appropriate for the work we perform. Ask for details when you request your quote if your property manager or HOA requires proof of insurance.",
+      "Yes. We carry coverage appropriate for the work we perform. If your property manager or HOA requires proof of insurance, ask when you request your quote and we\u2019ll provide it.",
   },
   {
     id: "cancellation",
-    question: "What is your cancellation or reschedule policy?",
+    question: "What\u2019s your cancellation policy?",
     answer:
-      "Life changes—contact us as soon as you know you need to move a visit. We will work with you on rescheduling. Specific windows and any fees are shared in your service agreement or confirmation so you are never surprised.",
+      "Life changes \u2014 contact us as soon as you know you need to move a visit. We\u2019ll work with you on rescheduling. Specific windows and any fees are shared in your service agreement so you\u2019re never caught off guard.",
   },
   {
     id: "first-visit",
     question: "What happens on the first visit?",
     answer:
-      "We confirm preferred access (lockbox, code, someone on site), your checklist, and any add-ons. After the first clean, feedback helps us fine-tune timing and priorities for turnovers or recurring service.",
+      "We confirm access (lockbox, code, someone on site), your checklist, and any add-ons. After the first clean, your feedback helps us fine-tune timing and priorities \u2014 whether it\u2019s turnovers or recurring service.",
   },
 ];
 

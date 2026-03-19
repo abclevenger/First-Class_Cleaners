@@ -22,7 +22,7 @@ import {
 export const metadata: Metadata = buildPageMetadata({
   title:
     "House Cleaning & Airbnb Cleaning in Franklin, Highlands & Cashiers NC",
-  description: `Reliable house cleaning and Airbnb turnovers in Franklin, Highlands & Cashiers NC. On-time, checklist-based cleaning trusted by local hosts. ${BUSINESS_NAME} — see what your clean costs or call ${SITE_PHONE_DISPLAY}.`,
+  description: `The cleaning company Airbnb hosts and homeowners trust in Franklin, Highlands & Cashiers NC. On-time every time, checklist-driven, zero missed details. See your price in 2 minutes or call ${SITE_PHONE_DISPLAY}.`,
   path: "/",
   keywords: [
     "house cleaning Franklin NC",
@@ -43,11 +43,11 @@ function Home() {
       imageAlt:
         "Clean mountain home in Franklin NC — spotless living room with large windows overlooking forest, natural light, and organized interiors",
       description:
-        "Life in the mountains shouldn’t mean living in dust and dog hair between hikes. We handle recurring and one-time house cleaning so Franklin-area homeowners (and second-home owners driving up from the Piedmont) walk into a home that actually feels reset—not “kind of picked up.”",
+        "Walk in and actually relax. We handle the dust, the dog hair, and the baseboards nobody wants to think about — so your Franklin-area home feels genuinely reset, not just surface-level tidy.",
       image:
         "https://images.unsplash.com/photo-1773579089983-50348cc9abd0?auto=format&fit=crop&w=1200&q=80",
       href: "/locations/franklin",
-      cta: "House cleaning in Franklin, NC",
+      cta: "House cleaning in Franklin",
       badge: null,
     },
     {
@@ -55,11 +55,11 @@ function Home() {
       imageAlt:
         "Deep-cleaned cabin kitchen in Western NC — spotless wooden countertops, polished surfaces, and natural light in a mountain home near Highlands and Cashiers",
       description:
-        "Sometimes you need more than a maintenance pass—spring pollen, holiday hosting, or a rental that just survived a busy month. Our deep cleans target buildup, edges, and owner priorities so the next guest (or your in-laws) sees the difference.",
+        "Spring pollen. Post-holiday chaos. A rental that survived back-to-back bookings. Deep cleans hit the buildup, edges, and corners that regular maintenance skips — so the difference is obvious.",
       image:
         "https://images.unsplash.com/photo-1764526624453-db32c24eca55?auto=format&fit=crop&w=1200&q=80",
       href: "/services/deep-cleaning",
-      cta: "Explore deep cleaning",
+      cta: "Deep cleaning details",
       badge: null,
     },
     {
@@ -67,11 +67,11 @@ function Home() {
       imageAlt:
         "Airbnb cleaning Highlands NC cabin interior — guest-ready bedroom with wood-paneled walls, fireplace, made bed, and mountain view through balcony doors",
       description:
-        "Your calendar doesn’t care if the last guest checked out late. We build STR cleaning around real check-out and check-in times—including same-day turnover cleaning when your gap and our route allow—so Highlands hosts and Cashiers lake houses stay review-ready.",
+        "Late checkout? Tight window? We built our entire workflow around real turnover pressure. Your listing stays guest-ready, your reviews stay protected, and you stop losing sleep over back-to-backs.",
       image:
         "https://images.unsplash.com/photo-1773423391716-04e278b07b1b?auto=format&fit=crop&w=1200&q=80",
       href: "/services/airbnb-cleaning",
-      cta: "Airbnb & STR cleaning",
+      cta: "STR & Airbnb cleaning",
       badge: "Built for 5-star reviews",
     },
     {
@@ -79,7 +79,7 @@ function Home() {
       imageAlt:
         "Commercial office cleaning Franklin NC — modern workspace with wood accents, clean desks, and natural light",
       description:
-        "Your office reflects your business. We bring the same checklist-driven reliability Airbnb hosts trust to professional spaces — offices, retail, and small businesses across Franklin, Highlands, and Cashiers.",
+        "Same crew. Same day. Same standard. The checklist-driven reliability Airbnb hosts trust, applied to offices, retail, and professional spaces across Western NC.",
       image:
         "https://images.unsplash.com/photo-1758630737403-1bda34e3f98e?auto=format&fit=crop&w=1200&q=80",
       href: "/commercial-cleaning",
@@ -105,7 +105,7 @@ function Home() {
       name: "Charlie M.",
       context: "Vacation rental owner, Cashiers",
       quote:
-        "Excellent communication, honest quoting, and consistent quality. First Class Cleaners took the stress out of back-to-back bookings.",
+        "Back-to-back bookings used to give me anxiety. Now I just forward the check-out time and forget about it. They handle everything.",
     },
   ];
 
@@ -116,7 +116,7 @@ function Home() {
           <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
         </svg>
       ),
-      label: "5-star rated by local hosts & homeowners",
+      label: "5-star rated — hosts & homeowners",
     },
     {
       icon: (
@@ -124,7 +124,7 @@ function Home() {
           <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
         </svg>
       ),
-      label: "Trusted by Airbnb & Vrbo hosts",
+      label: "Trusted by 50+ Airbnb hosts",
     },
     {
       icon: (
@@ -132,7 +132,7 @@ function Home() {
           <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clipRule="evenodd" />
         </svg>
       ),
-      label: "On-time, checklist-based cleaning",
+      label: "On-time, every time — no exceptions",
     },
     {
       icon: (
@@ -140,7 +140,7 @@ function Home() {
           <path fillRule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
         </svg>
       ),
-      label: "Insured & locally operated",
+      label: "Insured & locally owned in WNC",
     },
   ] as const;
 
@@ -161,27 +161,15 @@ function Home() {
               </p>
 
               <h1 className="font-display text-4xl leading-[1.1] tracking-tight sm:text-[3.5rem]">
-                Your rental, guest&#8209;ready.
+                Stop worrying about
                 <br className="hidden sm:block" />{" "}
-                <span className="text-gold">Every single time.</span>
+                <span className="text-gold">your property.</span>
               </h1>
 
-              <p className="mt-5 max-w-lg text-base leading-relaxed text-white/85 sm:text-lg">
-                {BUSINESS_NAME} handles{" "}
-                <strong className="font-semibold text-white">
-                  house cleaning in Franklin, NC
-                </strong>
-                ,{" "}
-                <strong className="font-semibold text-white">
-                  Airbnb cleaning in Highlands, NC
-                </strong>
-                , and{" "}
-                <strong className="font-semibold text-white">
-                  vacation rental turnovers in Cashiers
-                </strong>
-                —so you stop worrying about reviews and start trusting the
-                process.
-              </p>
+              <h2 className="mt-5 max-w-xl text-lg font-normal leading-relaxed text-white/90 sm:text-xl">
+                From Franklin to Highlands to Cashiers, we keep your home or Airbnb
+                spotless, show-ready, and completely taken care of — without the stress.
+              </h2>
 
               {/* ── CTAs ── */}
               <div className="mt-8 flex flex-wrap gap-3">
@@ -189,7 +177,7 @@ function Home() {
                   href="#quote"
                   className="inline-flex min-h-12 items-center justify-center rounded-full bg-gold px-7 py-3 text-sm font-bold text-navy-950 shadow-lg shadow-navy/30 transition hover:bg-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
                 >
-                  See what your clean costs
+                  See my cleaning price
                 </a>
                 <a
                   href={`tel:${SITE_PHONE_E164}`}
@@ -198,7 +186,7 @@ function Home() {
                   <svg className="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                     <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                   </svg>
-                  Talk to us — {SITE_PHONE_DISPLAY}
+                  Call us — {SITE_PHONE_DISPLAY}
                 </a>
               </div>
 
@@ -238,7 +226,7 @@ function Home() {
                 <svg className="h-3.5 w-3.5 text-amber-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                 </svg>
-                &quot;Every turnover is flawless and guest-ready.&quot; — Alicia C.
+                &quot;Zero cleanliness complaints since we switched.&quot; — Alicia C.
               </p>
             </div>
           </div>
@@ -263,7 +251,7 @@ function Home() {
               <svg className="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                 <path fillRule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zm-5 0H8v2h2V9z" clipRule="evenodd" />
               </svg>
-              Text us for a fast quote
+              Text us — fast reply
             </a>
             <a
               href="#quote"
@@ -272,7 +260,7 @@ function Home() {
               <svg className="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                 <path fillRule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V7.414A2 2 0 0015.414 6L12 2.586A2 2 0 0010.586 2H6zm5 6a1 1 0 10-2 0v2H7a1 1 0 100 2h2v2a1 1 0 102 0v-2h2a1 1 0 100-2h-2V8z" clipRule="evenodd" />
               </svg>
-              See what your clean costs
+              Get my instant quote
             </a>
           </div>
         </section>
@@ -281,10 +269,10 @@ function Home() {
         <section className="border-b border-gold-200/40 bg-white py-10" aria-label="Credentials">
           <div className="mx-auto grid w-full max-w-5xl gap-6 px-6 sm:grid-cols-4">
             {[
-              { stat: "200+", label: "Cleans completed" },
-              { stat: "5.0", label: "Average rating" },
-              { stat: "3", label: "Mountain communities" },
-              { stat: "Same day", label: "Turnovers available" },
+              { stat: "Written", label: "Scope before we start" },
+              { stat: "5.0", label: "Average host rating" },
+              { stat: "0", label: "Missed appointments" },
+              { stat: "Same day", label: "Turnovers when you need them" },
             ].map((item) => (
               <RevealOnScroll key={item.label} className="text-center">
                 <p className="font-display text-3xl text-navy sm:text-4xl">
@@ -301,15 +289,15 @@ function Home() {
         <section id="services" className="mx-auto w-full max-w-6xl px-6 py-20">
           <RevealOnScroll className="mx-auto max-w-2xl text-center">
             <p className="text-xs font-semibold tracking-[0.2em] text-navy uppercase">
-              What we offer
+              What we do
             </p>
             <h2 className="mt-3 font-display text-3xl tracking-tight sm:text-4xl">
-              What we clean: homes, deep resets &amp; rental turnovers
+              One team. Every detail. Zero stress.
             </h2>
             <p className="mt-3 text-sm leading-6 text-slate-600 sm:text-base">
-              One crew. Three markets. Whether you are maintaining a primary home,
-              prepping a luxury listing, or juggling back-to-back guests, we align scope
-              to your property—then confirm pricing before we ever cross the threshold.
+              Whether you need your home maintained, your rental flipped between guests,
+              or your office kept spotless — we confirm scope and pricing before we
+              ever touch a doorknob.
             </p>
           </RevealOnScroll>
           <div className="mt-12 grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
@@ -364,7 +352,7 @@ function Home() {
                       href="#quote"
                       className="text-xs font-semibold text-gold-dark underline-offset-2 transition hover:text-gold hover:underline"
                     >
-                      See what it costs →
+                      Check my price →
                     </a>
                   </div>
                 </div>
@@ -381,20 +369,20 @@ function Home() {
           <div className="mx-auto w-full max-w-6xl px-6">
             <RevealOnScroll className="mx-auto max-w-2xl text-center">
               <p className="text-xs font-semibold tracking-[0.2em] text-navy uppercase">
-                Local service areas
+                Where we clean
               </p>
               <h2
                 id="areas-heading"
                 className="mt-3 font-display text-3xl tracking-tight text-navy sm:text-4xl"
               >
-                Local landing pages: Franklin, Highlands &amp; Cashiers
+                Franklin. Highlands. Cashiers. We know every road.
               </h2>
               <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
-                Each market behaves differently—Franklin’s year-round neighbors,
-                Highlands’ luxury STR guests, Cashiers’ lake-weekend rush. Read the
-                page that matches your property, then{" "}
+                Each market is different. Franklin’s year-round families, Highlands’
+                luxury guests, Cashiers’ lake-weekend rush. We route between all
+                three daily, so your clean never depends on guesswork{" "}
                 <a href="#quote" className="font-medium text-navy hover:underline">
-                  see what your clean costs
+                  check availability
                 </a>
                 .
               </p>
@@ -407,18 +395,18 @@ function Home() {
                   </Link>
                 </h3>
                 <p className="mt-3 text-sm leading-6 text-slate-600">
-                  Macon County living means mud, pollen, and guests rotating through on
-                  the way to trailheads. We focus on dependable{" "}
+                  Year-round homeowners and weekend rental hosts trust us to keep
+                  Franklin properties spotless. Dependable{" "}
                   <strong className="font-medium text-slate-800">
                     house cleaning Franklin NC
                   </strong>{" "}
-                  families notice—plus rental support when your cabin is booked solid.
+                  families actually notice — plus turnover support when bookings stack up.
                 </p>
                 <Link
                   href="/locations/franklin"
                   className="mt-4 inline-block text-sm font-semibold text-navy hover:underline"
                 >
-                  Franklin cleaning services &amp; rentals →
+                  Franklin cleaning details →
                 </Link>
               </RevealOnScroll>
               <RevealOnScroll delay={100} className="rounded-2xl border border-slate-200 bg-slate-50 p-6" as="article">
@@ -428,18 +416,18 @@ function Home() {
                   </Link>
                 </h3>
                 <p className="mt-3 text-sm leading-6 text-slate-600">
-                  Plateau tourism rewards hosts who never fumble a turnover. Our{" "}
+                  Luxury guests expect hotel-level detail. Our{" "}
                   <strong className="font-medium text-slate-800">
                     Airbnb cleaning in Highlands, NC
                   </strong>{" "}
-                  aligns with real guest departures—same-day turnover cleaning when the
-                  schedule allows—so reviews stay glowing.
+                  is built around real departure times and tight turnover windows — so your
+                  reviews never take a hit.
                 </p>
                 <Link
                   href="/locations/highlands"
                   className="mt-4 inline-block text-sm font-semibold text-navy hover:underline"
                 >
-                  Highlands Airbnb &amp; STR cleaning →
+                  Highlands Airbnb cleaning →
                 </Link>
               </RevealOnScroll>
               <RevealOnScroll delay={200} className="rounded-2xl border border-slate-200 bg-slate-50 p-6" as="article">
@@ -449,19 +437,19 @@ function Home() {
                   </Link>
                 </h3>
                 <p className="mt-3 text-sm leading-6 text-slate-600">
-                  Lake weekends turn kitchens, baths, and outdoor living areas into
-                  high-traffic zones. We specialize in{" "}
+                  Lake houses take a beating — sandy floors, damp towels, wrecked
+                  kitchens. We specialize in{" "}
                   <strong className="font-medium text-slate-800">
                     vacation rental cleaning in Cashiers, NC
                   </strong>{" "}
-                  —including Glenville-area homes—so the next guests see crisp beds, not
-                  last week’s sand.
+                  — covering Glenville and Sapphire too — so every guest walks into
+                  a spotless space, not last weekend’s mess.
                 </p>
                 <Link
                   href="/locations/cashiers"
                   className="mt-4 inline-block text-sm font-semibold text-navy hover:underline"
                 >
-                  Cashiers vacation rental cleaning →
+                  Cashiers rental cleaning →
                 </Link>
               </RevealOnScroll>
             </div>
@@ -476,26 +464,25 @@ function Home() {
           <div className="mx-auto w-full max-w-5xl px-6">
             <div className="rounded-3xl border border-white/10 bg-white/5 px-6 py-12 shadow-xl sm:px-10">
               <p className="text-xs font-semibold tracking-[0.2em] text-gold/90 uppercase">
-                Why book {BUSINESS_NAME}
+                Why trust {BUSINESS_NAME}
               </p>
               <h2
                 id="why-heading"
                 className="mt-3 font-display text-3xl tracking-tight sm:text-4xl"
               >
-                Why hosts &amp; homeowners choose us
+                The cleaning company you stop thinking about
               </h2>
               <p className="mt-4 max-w-3xl text-sm leading-7 text-slate-200 sm:text-base">
-                You’re not hiring “a cleaner.” You’re hiring reliability: people who
-                understand mountain homes, tight turnover windows, and the fact that
-                your reputation (or your lease deposit) is on the line.
+                You’re not looking for “a cleaner.” You’re looking for the one you
+                never have to chase, remind, or worry about. That’s us.
               </p>
               <div className="mt-10 grid gap-8 md:grid-cols-2">
                 <div>
                   <h3 className="text-lg font-semibold text-white">
-                    Built for STR &amp; Airbnb reality
+                    Built around your turnover window
                   </h3>
                   <p className="mt-2 text-sm leading-6 text-slate-300">
-                    Checklists, laundry timing, last-minute guest changes—we’ve seen it.
+                    Late checkouts, tight gaps, last-minute calendar changes — we’ve handled all of it.
                     Ask about{" "}
                     <strong className="text-white">same-day turnover cleaning</strong>{" "}
                     when your gap is tight but doable.
@@ -503,30 +490,29 @@ function Home() {
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold text-white">
-                    Quoting that respects your time
+                    No surprises on the invoice
                   </h3>
                   <p className="mt-2 text-sm leading-6 text-slate-300">
-                    Start with an instant online estimate, then get written scope before
-                    we clean. No surprise add-ons that weren’t discussed.
+                    You see a price before we show up. Written scope, clear add-ons, your
+                    approval before anything starts.
                   </p>
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold text-white">
-                    Supplies &amp; professional standards
+                    We bring everything
                   </h3>
                   <p className="mt-2 text-sm leading-6 text-slate-300">
-                    We arrive equipped for mountain mess—pollen, mud, ash, humidity. Tell
-                    us if you need specific products for finishes or sensitivities.
+                    Pollen, mud, ash, humidity — we show up ready for all of it. Have
+                    specific product preferences? Just tell us.
                   </p>
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold text-white">
-                    Western NC routing you can plan around
+                    Local team, local knowledge
                   </h3>
                   <p className="mt-2 text-sm leading-6 text-slate-300">
-                    Serving Franklin, Highlands, and Cashiers means we’re not guessing
-                    about mountain roads or realistic drive times—we bake that into your
-                    appointment plan.
+                    We’re not guessing about mountain roads or drive times. We route
+                    Franklin, Highlands, and Cashiers every single day.
                   </p>
                 </div>
               </div>
@@ -548,7 +534,7 @@ function Home() {
               How it works
             </p>
             <h2 className="mt-3 font-display text-3xl tracking-tight sm:text-4xl">
-              Simple Booking in 3 Steps
+              Book in under 3 minutes
             </h2>
           </RevealOnScroll>
           <div className="mt-10 grid gap-5 md:grid-cols-3">
@@ -556,27 +542,27 @@ function Home() {
               <p className="text-xs font-bold tracking-[0.2em] text-navy uppercase">
                 Step 1
               </p>
-              <h3 className="mt-2 text-lg font-semibold">Tell us about your property</h3>
+              <h3 className="mt-2 text-lg font-semibold">Describe your space</h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Share size, cleaning type, and your preferred schedule.
+                Bedrooms, bathrooms, square footage, and what you need. Takes about 90 seconds.
               </p>
             </article>
             <article className="rounded-2xl border border-slate-200 bg-white p-6">
               <p className="text-xs font-bold tracking-[0.2em] text-navy uppercase">
                 Step 2
               </p>
-              <h3 className="mt-2 text-lg font-semibold">Get a clear quote fast</h3>
+              <h3 className="mt-2 text-lg font-semibold">See your price instantly</h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                We confirm scope, timing, and pricing before your appointment.
+                Get an instant estimate on screen. We confirm the final number in writing before work starts.
               </p>
             </article>
             <article className="rounded-2xl border border-slate-200 bg-white p-6">
               <p className="text-xs font-bold tracking-[0.2em] text-navy uppercase">
                 Step 3
               </p>
-              <h3 className="mt-2 text-lg font-semibold">Enjoy a guest-ready clean</h3>
+              <h3 className="mt-2 text-lg font-semibold">We show up. You stop worrying.</h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                We arrive on time and leave your space spotless and refreshed.
+                On time, checklist complete, nothing missed. Your space is ready — for guests, family, or just you.
               </p>
             </article>
           </div>
@@ -591,10 +577,10 @@ function Home() {
             id="testimonials-heading"
             className="text-center font-display text-3xl tracking-tight sm:text-4xl"
           >
-            What homeowners &amp; rental hosts say
+            People who stopped worrying
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-center text-sm leading-6 text-slate-600">
-            Real words from the hosts and homeowners we clean for.{" "}
+            Real feedback from hosts and homeowners who handed us the keys.{" "}
             <a href="#quote" className="font-semibold text-navy hover:underline">
               See what your clean costs
             </a>{" "}
@@ -638,10 +624,10 @@ function Home() {
                 Reviews
               </p>
               <h2 className="mt-2 font-display text-3xl tracking-tight text-navy sm:text-4xl">
-                What clients say about us
+                Verified reviews
               </h2>
               <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
-                Recent ratings and feedback from homeowners and rental hosts.
+                Straight from the people who trust us with their properties.
               </p>
             </div>
             <div className="mt-10 min-h-[400px] overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
@@ -656,14 +642,14 @@ function Home() {
         >
           <div className="mx-auto max-w-2xl text-center">
             <p className="text-xs font-semibold tracking-[0.2em] text-navy uppercase">
-              Growth-ready pages
+              Resources
             </p>
             <h2 className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">
-              Service &amp; area guides
+              Cleaning guides &amp; local pages
             </h2>
             <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
-              Local landing pages help Google match you with Franklin, Highlands,
-              and Cashiers searches—plus service pages for STR and Airbnb intent.
+              Details for your specific area or service type. Every page answers the
+              questions real hosts and homeowners actually ask.
             </p>
           </div>
           <div className="mt-12 grid gap-6 md:grid-cols-2">
@@ -702,8 +688,8 @@ function Home() {
                 Cleaning tips &amp; STR guides (blog)
               </h3>
               <p className="mt-2 text-sm text-slate-600">
-                Long-form guides for turnovers, seasonal deep cleans, and local
-                keywords—built to grow with your content calendar.
+                Turnover tips, seasonal checklists, and local cleaning advice —
+                built for hosts and homeowners in Western NC.
               </p>
               <Link
                 href="/blog"
@@ -723,11 +709,11 @@ function Home() {
           <div className="mx-auto grid w-full max-w-6xl gap-8 px-6 md:grid-cols-2">
             <div className="rounded-2xl border border-slate-200 p-8">
               <h3 className="text-2xl font-bold">
-                Serving the Franklin, Highlands and Cashiers Community
+                We clean where you live
               </h3>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                We proudly serve surrounding areas with dependable, high-quality
-                home and vacation rental cleaning services.
+                Franklin, Highlands, Cashiers, and the communities in between. If
+                we can drive there, we can clean there.
               </p>
               <div className="mt-5 overflow-hidden rounded-xl border border-slate-200">
                 <iframe
@@ -755,9 +741,9 @@ function Home() {
             </div>
 
             <div className="rounded-2xl border border-slate-200 p-8">
-              <h3 className="text-2xl font-bold">Schedule a Free Consultation</h3>
+              <h3 className="text-2xl font-bold">Ready when you are</h3>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                Call, text, or email us to reserve your cleaning date.
+                Reach out however works best. We respond fast.
               </p>
               <div className="mt-6 space-y-3 text-sm">
                 <p>

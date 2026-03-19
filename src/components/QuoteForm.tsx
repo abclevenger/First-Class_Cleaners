@@ -470,7 +470,7 @@ export function QuoteForm() {
         const errBody = (await response.json().catch(() => null)) as { message?: string } | null;
         throw new Error(errBody?.message ?? "Unable to submit your request.");
       }
-      setSubmitSuccess("We'll reach out shortly with a custom quote and schedule options.");
+      setSubmitSuccess("We\u2019ll reach out shortly with a custom quote and schedule options. Most businesses hear back within one business day.");
     } catch (err) {
       setSubmitError(err instanceof Error && err.message ? err.message : "We couldn't send your request just now. Please call or text us.");
     } finally {
@@ -499,18 +499,18 @@ export function QuoteForm() {
   return (
     <section id="quote" className="mx-auto w-full max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
       <div ref={formTopRef} className="mb-8 max-w-3xl">
-        <p className="text-xs font-semibold tracking-[0.2em] text-navy uppercase">Instant Quote</p>
+        <p className="text-xs font-semibold tracking-[0.2em] text-navy uppercase">Your Price</p>
         <div className="mt-2 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
           <h2 className="font-display text-3xl tracking-tight sm:text-4xl">
-            Get your instant cleaning quote
+            See what your clean costs
           </h2>
           <p className="shrink-0 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-600">
-            About 2 minutes
+            Takes 2 min
           </p>
         </div>
         <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
-          Tell us about your space and we&apos;ll show a ballpark range or connect you with a
-          custom quote. Nothing is booked until you approve.
+          Answer a few quick questions and we&apos;ll show your price range instantly.
+          Nothing is booked until you say so.
         </p>
       </div>
 
@@ -521,7 +521,7 @@ export function QuoteForm() {
           {!category && (
             <div>
               <h3 className="text-lg font-bold text-navy">What type of space?</h3>
-              <p className="mt-1 text-sm text-slate-500">This helps us give you the most accurate quote.</p>
+              <p className="mt-1 text-sm text-slate-500">This helps us show you the right price.</p>
               <div className="mt-6 grid gap-3">
                 {CATEGORIES.map((cat) => (
                   <button
@@ -670,7 +670,7 @@ export function QuoteForm() {
                         autoComplete="tel" placeholder="(704) 555-0100" />
                     </FormField>
                   </div>
-                  <StepNav canBack onBack={() => { setResStep(2); scrollToTop(); }} nextLabel="See my estimate" isSubmit isSubmitting={isSubmitting} />
+                  <StepNav canBack onBack={() => { setResStep(2); scrollToTop(); }} nextLabel="See my price" isSubmit isSubmitting={isSubmitting} />
                 </div>
               )}
             </form>
@@ -688,7 +688,7 @@ export function QuoteForm() {
               {/* Step 1: Business info */}
               {comStep === 1 && (
                 <div>
-                  <h3 className="text-lg font-bold text-navy">Tell us about your space</h3>
+                  <h3 className="text-lg font-bold text-navy">About your space</h3>
                   <div className="mt-5 space-y-5">
                     <div>
                       <p className="text-sm font-medium text-slate-800">Type of space *</p>
@@ -832,7 +832,7 @@ export function QuoteForm() {
                       </select>
                     </FormField>
                   </div>
-                  <StepNav canBack onBack={() => { setComStep(3); scrollToTop(); }} nextLabel="Request custom quote" isSubmit isSubmitting={isSubmitting} />
+                  <StepNav canBack onBack={() => { setComStep(3); scrollToTop(); }} nextLabel="Request my custom quote" isSubmit isSubmitting={isSubmitting} />
                 </div>
               )}
             </form>
@@ -933,7 +933,7 @@ export function QuoteForm() {
                     </div>
                   ) : (
                     <p className="text-sm text-slate-500">
-                      Complete the form and tap <span className="font-medium text-slate-700">See my estimate</span> to see your breakdown.
+                      Complete the form and tap <span className="font-medium text-slate-700">See my price</span> to see your breakdown.
                     </p>
                   )}
                 </div>
