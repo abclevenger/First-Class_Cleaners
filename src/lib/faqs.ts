@@ -1,22 +1,30 @@
+import { SITE_EMAIL, SITE_PHONE_DISPLAY } from "@/lib/site";
+
 export type FaqItem = {
   id: string;
   question: string;
   answer: string;
 };
 
-/** Homepage + general business FAQs — used for visible content and FAQPage schema */
+/** Homepage + general business FAQs — visible accordions; FAQPage JSON-LD is merged in `homepageJsonLdGraph()`. */
 export const HOMEPAGE_FAQS: FaqItem[] = [
   {
     id: "service-areas",
-    question: "What areas do you serve?",
+    question: "What areas do you serve for house cleaning and Airbnb turnovers?",
     answer:
-      "We focus on Franklin, Highlands, and Cashiers, North Carolina, and nearby mountain communities. If you are close to those towns, include your address on the quote form and we will confirm coverage and drive time.",
+      "We focus on Franklin, Highlands, and Cashiers, North Carolina, plus nearby mountain communities along typical drive routes. Drop your address into the quote form—we’ll confirm coverage, drive time, and pricing before we lock a date.",
+  },
+  {
+    id: "same-day-turnover",
+    question: "Do you offer same-day turnover cleaning for short-term rentals?",
+    answer:
+      "Often yes—when your check-out and check-in window allows enough time and we have crew availability that day. Same-day turnover cleaning is common in busy markets like Highlands and Cashiers, but we never promise a slot without confirming drive time, property size, and your exact times. Tell us your gap when you request an instant quote.",
   },
   {
     id: "str-airbnb",
-    question: "Do you clean vacation rentals and Airbnb properties?",
+    question: "Do you clean Airbnb and Vrbo properties in Highlands or Cashiers?",
     answer:
-      "Yes. We provide short-term rental and Airbnb-style turnover cleaning—aligned with your check-out and check-in windows when you share your schedule. We can also add laundry, restocking, and other extras scoped in your official quote.",
+      "Yes. We specialize in host-ready turnovers: kitchens, baths, floors, linen resets, trash removal, and checklist items you specify. Share your platform (Airbnb, Vrbo, direct) and your checkout/check-in times so we can align the clean with real guest movement—not guesswork.",
   },
   {
     id: "supplies",
@@ -28,13 +36,13 @@ export const HOMEPAGE_FAQS: FaqItem[] = [
     id: "quote-vs-final",
     question: "Is the online estimate my final price?",
     answer:
-      "No. The website calculator gives a ballpark range from the details you enter. We provide a written quote and your approval before any paid work. Final price reflects property condition, scope, and any special requests confirmed in advance.",
+      "No—the instant quote is a starting point from the details you enter (beds, baths, sq ft, add-ons). You’ll get written scope and approval before any paid work. Final price reflects real-world condition, access, pets, and specials agreed in advance.",
   },
   {
     id: "booking",
-    question: "How do I schedule a cleaning?",
+    question: "How do I schedule house cleaning or a rental turnover?",
     answer:
-      "You can request a quote through our online form, call or text (704) 594-9977, email info@firstclasscleaners.com, or use the chat on this site. We will confirm scope, timing, and pricing before we lock in your appointment.",
+      `Start with our online quote for the fastest ballpark, or call/text ${SITE_PHONE_DISPLAY} and email ${SITE_EMAIL}. We confirm scope, timing (including same-day turnover cleaning when possible), and pricing before your appointment is official.`,
   },
   {
     id: "deep-vs-standard",

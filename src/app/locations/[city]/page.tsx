@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import {
   LOCATIONS,
   LOCATION_CITIES,
   type LocationCity,
 } from "@/lib/growth/locations";
 import { SERVICE_SLUGS, SERVICES } from "@/lib/growth/services";
+import { buildPageMetadata } from "@/lib/seo/build-metadata";
 import { SITE_PHONE_E164, SITE_URL } from "@/lib/site";
 
 type Props = { params: Promise<{ city: string }> };
@@ -22,26 +24,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   const city = raw as LocationCity;
   const page = LOCATIONS[city];
-  const canonical = `${SITE_URL}/locations/${city}`;
-
-  return {
+  return buildPageMetadata({
     title: page.title,
     description: page.description,
+    path: `/locations/${city}`,
     keywords: page.keywords,
-    alternates: { canonical },
-    openGraph: {
-      title: page.title,
-      description: page.description,
-      url: canonical,
-      type: "article",
-      locale: "en_US",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: page.title,
-      description: page.description,
-    },
-  };
+    ogType: "article",
+  });
 }
 
 export default async function LocationPage({ params }: Props) {
@@ -130,21 +119,12 @@ export default async function LocationPage({ params }: Props) {
       />
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-3xl flex-col gap-3 px-4 py-8 sm:px-6">
-          <nav className="text-sm text-slate-600">
-            <Link href="/" className="text-emerald-700 hover:underline">
-              Home
-            </Link>
-            <span className="mx-2" aria-hidden>
-              /
-            </span>
-            <Link href="/locations" className="text-emerald-700 hover:underline">
-              Locations
-            </Link>
-            <span className="mx-2" aria-hidden>
-              /
-            </span>
-            <span>{page.name}</span>
-          </nav>
+          <Breadcrumbs
+            items={[
+              { label: "Locations", href: "/locations" },
+              { label: page.name },
+            ]}
+          />
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
             {page.h1}
           </h1>
@@ -152,9 +132,9 @@ export default async function LocationPage({ params }: Props) {
           <div>
             <Link
               href="/#quote"
-              className="inline-flex min-h-11 items-center justify-center rounded-full bg-emerald-700 px-6 py-3 text-sm font-semibold text-white hover:bg-emerald-800"
+              className="inline-flex min-h-11 items-center justify-center rounded-full bg-navy px-6 py-3 text-sm font-semibold text-white hover:bg-navy-dark"
             >
-              Get a free estimate
+              Get Instant Quote
             </Link>
           </div>
         </div>
@@ -182,7 +162,7 @@ export default async function LocationPage({ params }: Props) {
               <li key={slug}>
                 <Link
                   href={`/services/${slug}`}
-                  className="text-emerald-800 hover:underline"
+                  className="text-navy hover:underline"
                 >
                   {SERVICES[slug].h1}
                 </Link>
@@ -198,7 +178,7 @@ export default async function LocationPage({ params }: Props) {
               <li key={c}>
                 <Link
                   href={`/locations/${c}`}
-                  className="rounded-full border border-slate-200 bg-white px-3 py-1 text-emerald-800 hover:border-emerald-300"
+                  className="rounded-full border border-slate-200 bg-white px-3 py-1 text-navy hover:border-gold-200"
                 >
                   {LOCATIONS[c].name}
                 </Link>

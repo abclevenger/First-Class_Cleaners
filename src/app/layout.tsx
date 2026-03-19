@@ -1,8 +1,16 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { DM_Serif_Display, Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import { Analytics } from "@/components/Analytics";
+import { ScrollCta } from "@/components/ScrollCta";
 import { SiteShell } from "@/components/SiteShell";
+import {
+  BUSINESS_ADDRESS_LOCALITY,
+  BUSINESS_ADDRESS_REGION,
+  BUSINESS_NAME,
+  DEFAULT_OG_IMAGE,
+  SITE_URL,
+} from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -15,52 +23,53 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const dmSerif = DM_Serif_Display({
+  variable: "--font-display",
+  weight: "400",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.firstclasscleanersnc.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "First Class Cleaners | Short Term Rental Cleaning",
-    template: "%s | First Class Cleaners",
+    default: `${BUSINESS_NAME} | House & Airbnb Cleaning in Western NC`,
+    template: `%s | ${BUSINESS_NAME}`,
   },
   description:
-    "First Class Cleaners provides premium home and short term rental cleaning in Franklin, Highlands, and Cashiers, NC.",
+    "House cleaning & Airbnb / STR turnovers in Franklin, Highlands & Cashiers, NC. Same-day turnover cleaning when scheduling allows. Get an instant quote online.",
   keywords: [
-    "short term rental cleaning",
-    "vacation rental cleaning",
-    "airbnb cleaning service",
-    "home cleaning franklin nc",
-    "house cleaning highlands nc",
-    "cleaning service cashiers nc",
-    "deep cleaning service",
+    "house cleaning Franklin NC",
+    "Airbnb cleaning Highlands NC",
+    "vacation rental cleaning Cashiers NC",
+    "same day turnover cleaning",
+    "short-term rental cleaning Western NC",
     "first class cleaners",
   ],
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "First Class Cleaners | Short Term Rental Cleaning",
+    title: `${BUSINESS_NAME} | House & Airbnb Cleaning — Franklin, Highlands & Cashiers`,
     description:
-      "Reliable home and vacation rental cleaning services in Franklin, Highlands, and Cashiers, NC.",
+      "Fast, reliable home cleaning and rental turnovers across Franklin, Highlands & Cashiers. Instant online quotes + same-day STR turnovers when possible.",
     url: "/",
-    siteName: "First Class Cleaners",
+    siteName: BUSINESS_NAME,
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=80",
-        width: 1200,
-        height: 800,
-        alt: "North Carolina mountain cabin cleaned by First Class Cleaners",
+        url: DEFAULT_OG_IMAGE.url,
+        width: DEFAULT_OG_IMAGE.width,
+        height: DEFAULT_OG_IMAGE.height,
+        alt: DEFAULT_OG_IMAGE.alt,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "First Class Cleaners",
-    description:
-      "Premium home and short term rental cleaning in Franklin, Highlands, and Cashiers, NC.",
-    images: [
-      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=80",
-    ],
+    title: BUSINESS_NAME,
+    description: `House cleaning & short-term rental cleaning near ${BUSINESS_ADDRESS_LOCALITY}, ${BUSINESS_ADDRESS_REGION}.`,
+    images: [DEFAULT_OG_IMAGE.url],
   },
   robots: {
     index: true,
@@ -84,10 +93,11 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full scroll-smooth antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${dmSerif.variable} h-full scroll-smooth antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <SiteShell>{children}</SiteShell>
+        <ScrollCta />
         <Analytics />
         <Script
           id="leadconnector-chat-widget"

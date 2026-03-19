@@ -1,44 +1,32 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import {
   LOCATIONS,
   LOCATION_CITIES,
 } from "@/lib/growth/locations";
-import { SITE_URL } from "@/lib/site";
+import { buildPageMetadata } from "@/lib/seo/build-metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Service Areas | Franklin, Highlands & Cashiers, NC",
   description:
-    "First Class Cleaners serves Franklin, Highlands, and Cashiers, North Carolina with home cleaning, vacation rental turnovers, and deep cleaning. Explore each area and get a quote.",
-  alternates: { canonical: `${SITE_URL}/locations` },
-  openGraph: {
-    title: "Cleaning service areas in Western NC",
-    description:
-      "Local pages for Franklin, Highlands, and Cashiers—house cleaning and STR turnovers.",
-    url: `${SITE_URL}/locations`,
-    type: "website",
-  },
+    "First Class Cleaners serves Franklin, Highlands, and Cashiers, North Carolina with house cleaning, vacation rental turnovers, and deep cleaning. Explore each area and get a quote.",
+  path: "/locations",
   keywords: [
     "cleaning service Franklin Highlands Cashiers",
     "house cleaning Western North Carolina",
     "vacation rental cleaning NC",
+    "Airbnb cleaning Cashiers NC",
   ],
-};
+  ogType: "website",
+});
 
 export default function LocationsIndexPage() {
   return (
     <main id="main" className="pb-24 md:pb-0">
       <div className="border-b border-slate-200 bg-white">
         <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
-          <nav className="text-sm text-slate-600">
-            <Link href="/" className="text-emerald-700 hover:underline">
-              Home
-            </Link>
-            <span className="mx-2" aria-hidden>
-              /
-            </span>
-            <span className="text-slate-900">Locations</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "Locations" }]} />
           <h1 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
             Where we clean in Western North Carolina
           </h1>
@@ -59,7 +47,7 @@ export default function LocationsIndexPage() {
                   <h2 className="text-xl font-semibold text-slate-900">
                     <Link
                       href={`/locations/${city}`}
-                      className="text-emerald-800 hover:underline"
+                      className="text-navy hover:underline"
                     >
                       {p.name}, NC
                     </Link>
@@ -67,7 +55,7 @@ export default function LocationsIndexPage() {
                   <p className="mt-2 text-slate-600">{p.intro.slice(0, 220)}…</p>
                   <Link
                     href={`/locations/${city}`}
-                    className="mt-4 inline-block text-sm font-semibold text-emerald-700 hover:underline"
+                    className="mt-4 inline-block text-sm font-semibold text-navy hover:underline"
                   >
                     View {p.name} cleaning page →
                   </Link>
@@ -79,7 +67,7 @@ export default function LocationsIndexPage() {
         <p className="mt-10 text-center">
           <Link
             href="/#quote"
-            className="inline-flex min-h-11 items-center justify-center rounded-full bg-emerald-700 px-6 py-3 text-sm font-semibold text-white hover:bg-emerald-800"
+            className="inline-flex min-h-11 items-center justify-center rounded-full bg-navy px-6 py-3 text-sm font-semibold text-white hover:bg-navy-dark"
           >
             Get a free estimate
           </Link>

@@ -34,20 +34,21 @@ export interface QuoteLineItem {
 }
 
 export interface QuoteEstimate {
-  /** Itemized rows shown to the customer */
   lineItems: QuoteLineItem[];
-  /** Core cleaning subtotal (sqft + rooms + property type), before add-ons and area multiplier */
   subtotal: number;
   addOnTotal: number;
-  /** Dollar change from service-area multiplier (can be negative in theory) */
   areaAdjustment: number;
-  /** Final point estimate before rounding to “friendly” display */
   estimatedPrice: number;
-  /** Typical range — actual jobs vary with condition, access, and extras */
   rangeLow: number;
   rangeHigh: number;
-  /** If a minimum visit fee was applied, this is the bump amount */
   minimumApplied?: number;
+}
+
+/** Metadata for photos (binary sent as multipart `images` fields, not in JSON). */
+export interface QuotePropertyImageMeta {
+  name: string;
+  size: number;
+  type: string;
 }
 
 export interface QuoteRequestPayload {
@@ -55,4 +56,66 @@ export interface QuoteRequestPayload {
   estimate: QuoteEstimate;
   source: "website_quote_form";
   submittedAt: string;
+  propertyImages?: QuotePropertyImageMeta[];
 }
+
+/* ── Commercial / Office types ─────────────────────────────── */
+
+export type CommercialSpaceType =
+  | "office"
+  | "retail"
+  | "medical-dental"
+  | "salon-studio"
+  | "coworking"
+  | "other";
+
+export type CleaningFrequency =
+  | "daily"
+  | "3x-week"
+  | "2x-week"
+  | "weekly"
+  | "biweekly"
+  | "monthly"
+  | "one-time";
+
+export type CleaningTime = "business-hours" | "after-hours" | "flexible";
+
+export type CommercialScope =
+  | "floors"
+  | "restrooms"
+  | "trash-recycling"
+  | "desks-surfaces"
+  | "kitchen-breakroom"
+  | "windows-interior"
+  | "conference-rooms"
+  | "lobby-reception";
+
+export type CommercialCondition =
+  | "well-maintained"
+  | "standard"
+  | "deep-clean-needed";
+
+export interface CommercialFormData {
+  spaceType: CommercialSpaceType;
+  sqft: string;
+  frequency: CleaningFrequency;
+  cleaningTime: CleaningTime;
+  scope: CommercialScope[];
+  condition: CommercialCondition;
+  name: string;
+  phone: string;
+  email: string;
+  location: ServiceArea;
+}
+
+export interface CommercialQuotePayload {
+  formData: CommercialFormData;
+  source: "website_commercial_form";
+  submittedAt: string;
+}
+
+/** Discriminated union for the API route */
+export type AnyQuotePayload = QuoteRequestPayload | CommercialQuotePayload;
+
+/** Top-level category the user picks before entering either flow */
+export type QuoteCategory = "str" | "residential" | "commercial";

@@ -1,25 +1,20 @@
 import Link from "next/link";
-import { HOMEPAGE_FAQS, faqItemsToJsonLd } from "@/lib/faqs";
+import { HOMEPAGE_FAQS } from "@/lib/faqs";
 
+/** Visible FAQ; JSON-LD is included in `homepageJsonLdGraph()` on the homepage. */
 export function FaqSection() {
-  const jsonLd = faqItemsToJsonLd(HOMEPAGE_FAQS);
-
   return (
     <section
       id="faq"
       className="border-t border-slate-200 bg-white py-16 sm:py-20"
       aria-labelledby="faq-heading"
     >
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
       <div className="mx-auto w-full max-w-3xl px-4 sm:px-6">
         <div className="text-center">
-          <p className="text-xs font-semibold tracking-[0.2em] text-emerald-700 uppercase">
+          <p className="text-xs font-semibold tracking-[0.2em] text-navy uppercase">
             FAQ
           </p>
-          <h2 id="faq-heading" className="mt-2 text-3xl font-bold tracking-tight">
+          <h2 id="faq-heading" className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">
             Frequently asked questions
           </h2>
           <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
@@ -37,7 +32,7 @@ export function FaqSection() {
                 <span className="flex items-start justify-between gap-3">
                   <span className="text-left">{item.question}</span>
                   <span
-                    className="mt-0.5 shrink-0 text-emerald-700 transition group-open:rotate-180"
+                    className="mt-0.5 shrink-0 text-navy transition group-open:rotate-180"
                     aria-hidden
                   >
                     <svg
@@ -62,12 +57,12 @@ export function FaqSection() {
         </div>
         <p className="mt-8 text-center text-sm text-slate-600">
           Still have questions?{" "}
-          <Link href="/#contact" className="font-semibold text-emerald-700 hover:underline">
+          <Link href="/#contact" className="font-semibold text-navy hover:underline">
             Contact us
           </Link>{" "}
           or{" "}
-          <Link href="/#quote" className="font-semibold text-emerald-700 hover:underline">
-            get a quote
+          <Link href="/#quote" className="font-semibold text-navy hover:underline">
+            get an instant quote
           </Link>
           .
         </p>

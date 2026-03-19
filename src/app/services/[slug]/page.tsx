@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { JsonLd } from "@/components/JsonLd";
 import {
   LOCATION_CITIES,
   LOCATIONS,
@@ -11,6 +13,8 @@ import {
   SERVICE_SLUGS,
   type ServiceSlug,
 } from "@/lib/growth/services";
+import { buildPageMetadata } from "@/lib/seo/build-metadata";
+import { servicePageJsonLd } from "@/lib/seo/schema";
 import { SITE_URL } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -24,19 +28,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!isServiceSlug(raw)) return { title: "Service" };
   const slug = raw as ServiceSlug;
   const page = SERVICES[slug];
-  const canonical = `${SITE_URL}/services/${slug}`;
 
-  return {
+  return buildPageMetadata({
     title: page.title,
     description: page.description,
-    alternates: { canonical },
-    openGraph: {
-      title: page.title,
-      description: page.description,
-      url: canonical,
-      type: "article",
-    },
-  };
+    path: `/services/${slug}`,
+    keywords: [
+      "Franklin NC cleaning",
+      "Highlands NC cleaning",
+      "Cashiers NC cleaning",
+      page.h1,
+    ],
+    ogType: "article",
+  });
 }
 
 export default async function ServicePage({ params }: Props) {
@@ -45,24 +49,26 @@ export default async function ServicePage({ params }: Props) {
   const slug = raw as ServiceSlug;
   const page = SERVICES[slug];
 
+  const canonical = `${SITE_URL}/services/${slug}`;
+
   return (
     <main id="main" className="pb-24 md:pb-0">
+      <JsonLd
+        data={servicePageJsonLd({
+          name: page.h1,
+          description: page.description,
+          url: canonical,
+        })}
+      />
       <article className="bg-slate-50 text-slate-900">
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-3xl flex-col gap-3 px-4 py-8 sm:px-6">
-          <nav className="text-sm text-slate-600">
-            <Link href="/" className="text-emerald-700 hover:underline">
-              Home
-            </Link>
-            <span className="mx-2" aria-hidden>
-              /
-            </span>
-            <span className="text-slate-900">Services</span>
-            <span className="mx-2" aria-hidden>
-              /
-            </span>
-            <span className="capitalize">{slug.replace(/-/g, " ")}</span>
-          </nav>
+          <Breadcrumbs
+            items={[
+              { label: "Services", href: "/#services" },
+              { label: page.h1 },
+            ]}
+          />
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
             {page.h1}
           </h1>
@@ -70,9 +76,9 @@ export default async function ServicePage({ params }: Props) {
           <div>
             <Link
               href="/#quote"
-              className="inline-flex min-h-11 items-center justify-center rounded-full bg-emerald-700 px-6 py-3 text-sm font-semibold text-white hover:bg-emerald-800"
+              className="inline-flex min-h-11 items-center justify-center rounded-full bg-navy px-6 py-3 text-sm font-semibold text-white hover:bg-navy-dark"
             >
-              Get a free estimate
+              Get Instant Quote
             </Link>
           </div>
         </div>
@@ -93,7 +99,7 @@ export default async function ServicePage({ params }: Props) {
               <li key={c}>
                 <Link
                   href={`/locations/${c}`}
-                  className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-emerald-800 hover:border-emerald-300"
+                  className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-navy hover:border-gold-200"
                 >
                   {LOCATIONS[c].name}, NC
                 </Link>
@@ -109,12 +115,20 @@ export default async function ServicePage({ params }: Props) {
               <li key={s}>
                 <Link
                   href={`/services/${s}`}
-                  className="text-emerald-800 hover:underline capitalize"
+                  className="text-navy hover:underline"
                 >
-                  {s.replace(/-/g, " ")}
+                  {SERVICES[s].h1}
                 </Link>
               </li>
             ))}
+            <li>
+              <Link
+                href="/commercial-cleaning"
+                className="text-navy hover:underline"
+              >
+                Commercial & Office Cleaning
+              </Link>
+            </li>
           </ul>
         </section>
       </div>
